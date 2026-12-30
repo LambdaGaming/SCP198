@@ -1,16 +1,9 @@
 using System.ComponentModel;
-using Exiled.API.Interfaces;
 
 namespace SCP198;
 
-public sealed class Config : IConfig
+public class Config
 {
-	[Description( "Indicates whether the plugin is enabled or not" )]
-	public bool IsEnabled { get; set; } = true;
-
-	[Description( "Whether or not debug messages should be shown in the console." )]
-	public bool Debug { get; set; } = false;
-
 	[Description( "Chance of an item getting possessed by SCP-198 when picked up by a player. Must be between 0-100 and can be a decimal." )]
 	public double PossessionChance { get; set; } = 0.5;
 
@@ -26,12 +19,15 @@ public sealed class Config : IConfig
 	[Description( "Death reason that displays when a player is killed by SCP-198." )]
 	public string DeathMessage { get; set; } = "Attempting to forcefully remove SCP-198";
 
-	[Description( "Broadcast message that displays when an item infected with SCP-198 is picked up. Use {0} for the name of the item." )]
+	[Description( "Message for when an item infected with SCP-198 is picked up. Use {0} for the name of the item." )]
 	public string BroadcastPickup { get; set; } = "<color=red>The {0} binds tightly to your hand. You can't seem to remove it...</color>";
 
-	[Description( "Broadcast message that displays when a player tries to use an item that's infected with SCP-198." )]
+	[Description( "Message for when a player tries to use an item that's infected with SCP-198." )]
 	public string BroadcastItemUse { get; set; } = "<color=red>You attempt to use the item but it just sticks to your hand...</color>";
 
-	[Description( "Broadcast message that displays when a player attempts to drop an item infected with SCP-198. Use {0} for the name of the item." )]
+	[Description( "Message for when a player attempts to drop an item infected with SCP-198. Use {0} for the name of the item." )]
 	public string BroadcastDrop { get; set; } = "<color=red>You attempt to remove the {0} from your hand but it won't budge.</color>";
+
+	[Description( "Message for when a possessed item is successfully upgraded by SCP-914." )]
+	public string BroadcastUpgrade { get; set; } = "<color=red>SCP-198 has mysteriously vanished...</color>";
 }

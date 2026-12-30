@@ -1,3 +1,5 @@
+using InventorySystem.Items;
+
 namespace SCP198;
 
 internal static class RealNames
@@ -36,7 +38,10 @@ internal static class RealNames
 		{ ItemType.GunCrossvec, "Crossvec" },
 		{ ItemType.GunFSP9, "FSP-9" },
 		{ ItemType.GunLogicer, "Logicer" },
+		{ ItemType.GrenadeHE, "HE Grenade" },
+		{ ItemType.GrenadeFlash, "Flash Grenade" },
 		{ ItemType.GunCOM18, "COM-18" },
+		{ ItemType.SCP018, "SCP-018" },
 		{ ItemType.SCP268, "SCP-268" },
 		{ ItemType.Adrenaline, "Adrenaline" },
 		{ ItemType.Painkillers, "Painkillers" },
@@ -58,10 +63,20 @@ internal static class RealNames
 		{ ItemType.GunA7, "A7" },
 		{ ItemType.Lantern, "Lantern" },
 		{ ItemType.SCP1344, "SCP-1344" },
+		{ ItemType.Snowball, "Snowball" },
+		{ ItemType.Coal, "Coal" },
+		{ ItemType.SpecialCoal, "Coal" },
 		{ ItemType.SCP1507Tape, "Tape Player" },
 		{ ItemType.SurfaceAccessPass, "Surface Access Pass" },
 		{ ItemType.GunSCP127, "SCP-127" },
+		{ ItemType.MarshmallowItem, "Marshmallow" },
 		{ ItemType.SCP1509, "SCP-1509" },
 		{ ItemType.Scp021J, "Evil Water Botllef" },
 	};
+
+	internal static readonly List<ItemType> Blacklist = [
+		ItemType.Ammo12gauge, ItemType.Ammo44cal, ItemType.Ammo556x45,
+		ItemType.Ammo762x39, ItemType.Ammo9x19, ItemType.ArmorCombat,
+		ItemType.ArmorHeavy, ItemType.ArmorLight
+	];
 }
